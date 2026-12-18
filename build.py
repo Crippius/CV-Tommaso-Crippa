@@ -15,11 +15,8 @@ PROFILES = ROOT / "profiles"
 TEMPLATE = ROOT / "resume_template.tex"
 OUTPUT = ROOT / "resume.tex"
 
-PROFILE_FLAGS = {
-    "data-engineer": {"de": True,  "hpc": False, "phd": False},
-    "hpc":           {"de": False, "hpc": True,  "phd": False},
-    "phd":           {"de": False, "hpc": False, "phd": True},
-}
+# `variant:` in a profile yaml -> the template flag it turns on
+VARIANTS = {"data-engineer": "de", "hpc": "hpc", "phd": "phd"}
 
 
 def load_yaml(path: Path) -> dict:
@@ -87,10 +84,12 @@ def assemble(profile_name: str) -> str:
     skills_prog = build_skills_list(prog_ids, all_skills["tech_stack"])
     skills_tools = build_skills_list(tool_ids, all_skills["infrastructure"])
 
-    flags = PROFILE_FLAGS.get(profile_name, {})
+    variant = profile.get("variant")
+    if variant and variant not in VARIANTS:
+        sys.exit(f"Error: unknown variant '{variant}' in {profile_path} (use one of: {', '.join(VARIANTS)})")
     flag_lines = [
-        f"\\newif\\if{name}\\{name}{'true' if flags.get(name, False) else 'false'}"
-        for name in ["de", "hpc", "phd"]
+        f"\\newif\\if{name}\\{name}{'true' if VARIANTS.get(variant) == name else 'false'}"
+        for name in VARIANTS.values()
     ]
     profile_flags_block = "\n".join(flag_lines)
 

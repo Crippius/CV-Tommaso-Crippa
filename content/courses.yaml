@@ -1,31 +1,120 @@
+# Comments are context for tailoring the CV; only the display names are rendered.
 # Master's courses
+# Multicore, SIMD, GPU architectures and accelerators, memory models and consistency,
+# PRAM; multithreading and synchronization with POSIX threads, OpenMP, MPI, CUDA;
+# performance analysis and optimization; parallel patterns (map, reduce, scan, gather,
+# scatter); Halide. [Polimi diploma supplement.]
 parallel-computing: "Parallel Computing"
+# Feedforward, recurrent (RNN, LSTM) and convolutional networks; theory and practice of
+# deep learning for engineering problems (language, text, gene expression, image
+# recognition). [Polimi diploma supplement.]
 ann-dl: "Artificial Neural Networks and Deep Learning"
+# Big Data variety and velocity: NoSQL models and trade-offs (scalability, availability,
+# consistency); time series, data streams and event processing, both deductive (DSLs,
+# knowledge representation) and inductive (massive online learning, learning when to
+# forget); analysis pipeline from acquisition to visualization; hands-on on cloud Big
+# Data platforms. [Polimi diploma supplement.]
 streaming-analytics: "Streaming Data Analytics"
+# Decomposition, stationarity, smoothing; AR, MA, ARMA, ARIMA, SARIMA; unit root tests,
+# Hurst exponent; Kalman filter; Fourier transform and filtering; Prophet; MLP, RNN and
+# Echo State Network forecasting; PCA; nonlinear dynamics and chaos, Takens embedding;
+# multivariate series, Dynamic Time Warping, classification and clustering. [Polimi
+# diploma supplement.]
 time-series: "Time Series Analysis"
+# Stochastic and deep learning models combined with formal analysis; morphology, syntax,
+# semantics, pragmatics, voice, prosody, discourse, dialogue, sentiment analysis;
+# applications to human-machine interaction and text complexity. [Polimi diploma
+# supplement.]
 nlp: "Natural Language Processing"
+# DevOps: continuous integration, automated deployment, software delivery, deployment
+# pipelines, tool classification by quality attributes and integration; cultural and
+# management side. Assessed by project and homework. [uni.lu, via web search summary.]
 software-eng-env: "Software Engineering Environments"
+# Instruction, data, thread and gate-level parallelism; pipelining, superscalar,
+# speculative and out-of-order execution, vector and VLIW machines, multithreading,
+# GPUs, parallel microprocessors; hardware/software interaction for performance. [Polimi
+# diploma supplement.]
 advanced-arch: "Advanced Computer Architectures"
+# Data visualisation: design process and pipeline, human vision, tree, network,
+# multidimensional, text, temporal and geospatial visualisation, interaction and
+# evaluation; web visualisations with D3.js/ECharts and a Python backend (pandas,
+# scikit-learn, NetworkX). [uni.lu, via web search summary.]
 hpc-analytics: "High Performance Data Analytics and Visualisation"
+# Computational challenges of machine learning on HPC, mainly in Python:
+# parallelization, distribution, GPU use, profiling and optimizing ML code. [uni.lu, via
+# web search summary.]
 prog-ml-hpc: "Programming Machine Learning Algorithms for HPC"
+# Research seminar on advanced AI and logic: students present and discuss research
+# literature, sometimes with small research tasks. The theme changes by year. [uni.lu,
+# via web search summary.]
 selected-topics-ai: "Selected Topics in Artificial Intelligence"
+# Axiomatic information theory and quantum theory; quantum key distribution (QKD)
+# protocols and related technological issues. [Polimi diploma supplement.]
 quantum-comms: "Quantum Communications"
+# Quantum computing basics, transmon and trapped-ion hardware; Shor, QPE, Grover, HHL,
+# Bernstein-Vazirani; NISQ algorithms, quantum machine learning, quantum annealing.
+# [uni.lu, via web search summary.]
 quantum-algorithms: "Quantum Algorithms"
+# Lattice theory applied to parallel programming: CRDTs and delta-CRDTs, parallel
+# lattice programming, abstract satisfaction (constraint solving on GPUs), abstract
+# interpretation, neural network verification (not every year); labs. [Lecturer's course
+# page, ptal.github.io/teaching/ltpp.html.]
 lattice-theory: "Lattice Theory for Parallel Programming"
+# Bias-variance tradeoff, PCA, hierarchical and k-means clustering, linear and logistic
+# regression, subset selection, ridge and lasso, cross-validation, bootstrap,
+# classification and regression trees, bagging, random forests, boosting. [Polimi
+# diploma supplement.]
 applied-stats: "Applied Statistics"
+# Advanced C++ for numerical problems on HPC: design, programming and testing of
+# parallel scientific computing code; hands-on labs. [Polimi diploma supplement.]
 adv-scientific-computing: "Advanced Methods for Scientific Computing"
+# Efficient solvers for large sparse linear systems and eigenvalue problems on HPC;
+# computation and communication complexity; C++ labs. [Polimi diploma supplement.]
 numerical-linear-algebra: "Numerical Linear Algebra"
+# Finite element method for elliptic and parabolic PDEs, saddle-point, nonlinear and
+# multiphysics problems, domain decomposition, parallel FEM; C++ with deal.II, ParaView.
+# [Polimi diploma supplement.]
 numerical-pde: "Numerical Methods for Partial Differential Equations"
+# Modelling decision problems: graph and network optimization, linear programming,
+# integer programming. [Polimi diploma supplement.]
 operations-research: "Foundations of Operations Research"
+# Developed a physical board game in a team, applying project management techniques.
+# [From Tommaso.]
 project-management: "Project Management"
+# Spotting entrepreneurial opportunities, questioning startup myths, professionalizing
+# startup or research projects: problem identification, idea evaluation, market
+# research, brainstorming. [uni.lu, via web search summary.]
 entrepreneurship: "Entrepreneurship"
+# Robot mechanics, kinematics and dynamics, motion control, sensors and sensor fusion,
+# reactive and deliberative architectures, computer vision, mobile robot path planning
+# and localization. [Polimi diploma supplement.]
 robotics: "Robotics"
 
 # Bachelor's courses (add only when very relevant)
+# Relational databases, SQL querying and data manipulation, Entity-Relationship
+# conceptual design. [Polimi diploma supplement.]
 databases: "Data Bases 1"
+# Automata, grammars, Petri nets, computability, computational complexity,
+# NP-completeness; sorting, searching, stacks, queues, trees, hash tables, backtracking,
+# divide and conquer. [Polimi diploma supplement.]
 algorithms: "Algorithms and Principles of Computer Science"
+# Processes and threads, virtual memory, file systems, device drivers; digital logic,
+# processor microarchitecture, pipelining, caches, instruction sets, assembly and
+# linking. [Polimi diploma supplement.]
 computer-arch-os: "Computer Architectures and Operating Systems"
+# Exact and approximate algorithms on sequences, trees and graphs for DNA, RNA and
+# protein analysis, including next generation sequencing data. [Polimi diploma
+# supplement.]
 bioinformatics: "Bioinformatics Algorithms"
+# Internet architecture and protocol stack (application, transport, network, access),
+# communication system fundamentals, performance metrics and evaluation tools. [Polimi
+# diploma supplement.]
 networks: "Fundamentals of Internet and Communication Networks"
+# Object-oriented design, client-server and distributed programming in Java, event-based
+# GUI design, UML, software testing, lifecycle and configuration management. [Polimi
+# diploma supplement.]
 software-engineering: "Software Engineering"
+# Operational and transactional systems, ERP, CRM, distributed information systems,
+# Business Process Modelling, workflow and Web service technologies, IS planning,
+# security and cryptography basics. [Polimi diploma supplement.]
 information-systems: "Information Systems"

@@ -1,3 +1,4 @@
+variant: hpc
 tagline: "High Performance Computing Engineering Graduate"
 
 experiences:
@@ -7,10 +8,12 @@ experiences:
   - gdg
 
 projects:
+  - ai-factory-benchmark
   - alzheimer
   - graph-coloring
   - graphsage
   - hpc-streaming-telemetry
+  - e4l-cicd
 
 courses:
   - parallel-computing
@@ -32,3 +35,6 @@ skills:
     - slurm
     - dvc
     - cuda
+    - gitlab-ci
+    - apptainer
+    - vllm
