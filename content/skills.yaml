@@ -13,6 +13,7 @@ tech_stack:
   tensorflow: "TensorFlow"
   pytorch: "PyTorch (Advanced)"
   pyg: "PyG"
+  mpi: "MPI"
 
 infrastructure:
   git: "Git (Advanced)"
@@ -22,3 +23,4 @@ infrastructure:
   kubernetes: "Kubernetes"
   aws: "AWS"
   cuda: "CUDA"
+  linux: "Linux/Unix"
